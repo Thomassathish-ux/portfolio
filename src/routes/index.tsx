@@ -27,9 +27,9 @@ import { NewsletterFooter } from "@/components/NewsletterFooter";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Alex Marex — Strategic Branding & AI Design" },
+      { title: "Thomas Sathish — Strategic Branding & AI Design" },
       { name: "description", content: "Helping young and scaling businesses build strong design with strategic branding and AI." },
-      { property: "og:title", content: "Alex Marex — Strategic Branding & AI Design" },
+      { property: "og:title", content: "Thomas Sathish — Strategic Branding & AI Design" },
       { property: "og:description", content: "Helping young and scaling businesses build strong design." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -404,7 +404,7 @@ function WhyUs() {
           body="I don't just design screens — I design structured systems that scale with your product."
           className="md:absolute md:top-[90px] md:right-0"
         />
-        <img src={workWithMe} alt="Alex Marex working with a client" loading="lazy" width={662} height={547} className="mx-auto w-full max-w-[520px] md:absolute bottom-0 md:left-1/2 md:w-[630px] md:-translate-x-1/2" />
+        <img src={workWithMe} alt="Thomas Sathish working with a client" loading="lazy" width={662} height={547} className="mx-auto w-full max-w-[520px] md:absolute bottom-0 md:left-1/2 md:w-[630px] md:-translate-x-1/2" />
         <Step
           n="03"
           title="Developer-Friendly Delivery"
