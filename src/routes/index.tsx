@@ -38,12 +38,12 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const wrap = "mx-auto w-full max-w-[1194px]";
+const wrap = "mx-auto w-full max-w-[1194px] px-2";
 const h2 = "font-heading text-[34px] leading-[1.22] font-normal text-heading md:text-[44px]";
 const h3 = "font-heading text-[28px] leading-[1.25] font-medium text-foreground";
 const h8 = "font-heading text-[30px] leading-[1.25]  font-medium tracking-[0.20em] text-foreground";
-const h9 = "font-heading text-[100px] leading-[1.25] font-semibold tracking-[0.02em] text-foreground";
-const h10 = "font-heading text-[200px] leading-[1.25] font-bold tracking-[0.02em] text-foreground";
+const h9 = "font-heading text-[68px] leading-[1.25] font-semibold tracking-[0.02em] text-foreground md:text-[100px]";
+const h10 = "font-heading text-[110px] leading-[1.25] font-bold tracking-[0.02em] text-foreground md:text-[200px]";
 
 function Label({ children }: { children: string }) {
   return (

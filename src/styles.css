@@ -278,6 +278,7 @@
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  flex-shrink: 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -285,6 +286,7 @@
   font: inherit;
   letter-spacing: inherit;
   text-transform: inherit;
+  white-space: nowrap;
   cursor: pointer;
   transition: color 180ms ease;
 }
@@ -618,7 +620,7 @@
 
   .hero-editorial-wordmark {
     top: 10%;
-    font-size: clamp(58px, 19vw, 128px);
+    font-size: clamp(86px, 27vw, 170px);
   }
 
   .hero-editorial-portrait-image {
@@ -772,7 +774,7 @@
   z-index: 10;
   top: 0;
   bottom: 0;
-  width: clamp(890px, 5vw, 490px);
+  width: clamp(20px, 5vw, 72px);
   pointer-events: none;
 }
 
