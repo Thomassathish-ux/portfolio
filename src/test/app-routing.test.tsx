@@ -14,4 +14,16 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("matches the home page under the GitHub Pages project path", () => {
+    const router = createRouter({
+      routeTree,
+      basepath: "/portfolio",
+      context: { queryClient: new QueryClient() },
+    });
+
+    const location = router.buildLocation({ to: "/" });
+
+    expect(location.publicHref).toBe("/portfolio/");
+  });
 });

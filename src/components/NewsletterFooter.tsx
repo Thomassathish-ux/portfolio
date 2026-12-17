@@ -30,11 +30,13 @@ export function NewsletterFooter() {
       <footer className="relative z-10 mx-auto mt-[82px] flex w-[calc(100%-16px)] max-w-[1300px] flex-col justify-between gap-3 border-t border-border py-[24px] px-2 text-[13px] md:flex-row">
         <p>
           Copyright © {new Date().getFullYear()} . All Rights Reserved | Designed by{" "}
-          <a href="/#home" className="underline">Thomas Sathish</a>
+          <a href={`${import.meta.env.BASE_URL}#home`} className="underline">
+            Thomas Sathish
+          </a>
         </p>
         <p className="flex gap-3">
-          <a href="/#home">Privacy &amp; Policy</a>
-          <a href="/#home">Terms &amp; Condition</a>
+          <a href={`${import.meta.env.BASE_URL}#home`}>Privacy &amp; Policy</a>
+          <a href={`${import.meta.env.BASE_URL}#home`}>Terms &amp; Condition</a>
         </p>
       </footer>
     </section>
