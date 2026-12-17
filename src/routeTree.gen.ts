@@ -11,7 +11,6 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as CaseStudiesRouteImport } from './routes/case-studies'
-import { Route as IndexcopyRouteImport } from './routes/index copy'
 import { Route as ProductAndSaasUiDesignRouteImport } from './routes/product-and-saas-ui-design'
 import { Route as SkillsRouteImport } from './routes/skills'
 import { Route as UxArchitectureRouteImport } from './routes/ux-architecture'
@@ -25,11 +24,6 @@ const IndexRoute = IndexRouteImport.update({
 const CaseStudiesRoute = CaseStudiesRouteImport.update({
   id: '/case-studies',
   path: '/case-studies',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const IndexcopyRoute = IndexcopyRouteImport.update({
-  id: '/index copy',
-  path: '/index copy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ProductAndSaasUiDesignRoute = ProductAndSaasUiDesignRouteImport.update({
@@ -56,7 +50,6 @@ const VisualGraphicDesignRoute = VisualGraphicDesignRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/case-studies': typeof CaseStudiesRoute
-  '/index copy': typeof IndexcopyRoute
   '/product-and-saas-ui-design': typeof ProductAndSaasUiDesignRoute
   '/skills': typeof SkillsRoute
   '/ux-architecture': typeof UxArchitectureRoute
@@ -65,7 +58,6 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/case-studies': typeof CaseStudiesRoute
-  '/index copy': typeof IndexcopyRoute
   '/product-and-saas-ui-design': typeof ProductAndSaasUiDesignRoute
   '/skills': typeof SkillsRoute
   '/ux-architecture': typeof UxArchitectureRoute
@@ -75,7 +67,6 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/case-studies': typeof CaseStudiesRoute
-  '/index copy': typeof IndexcopyRoute
   '/product-and-saas-ui-design': typeof ProductAndSaasUiDesignRoute
   '/skills': typeof SkillsRoute
   '/ux-architecture': typeof UxArchitectureRoute
@@ -86,7 +77,6 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/case-studies'
-    | '/index copy'
     | '/product-and-saas-ui-design'
     | '/skills'
     | '/ux-architecture'
@@ -95,7 +85,6 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/case-studies'
-    | '/index copy'
     | '/product-and-saas-ui-design'
     | '/skills'
     | '/ux-architecture'
@@ -104,7 +93,6 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/case-studies'
-    | '/index copy'
     | '/product-and-saas-ui-design'
     | '/skills'
     | '/ux-architecture'
@@ -114,7 +102,6 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   CaseStudiesRoute: typeof CaseStudiesRoute
-  IndexcopyRoute: typeof IndexcopyRoute
   ProductAndSaasUiDesignRoute: typeof ProductAndSaasUiDesignRoute
   SkillsRoute: typeof SkillsRoute
   UxArchitectureRoute: typeof UxArchitectureRoute
@@ -135,13 +122,6 @@ declare module '@tanstack/react-router' {
       path: '/case-studies'
       fullPath: '/case-studies'
       preLoaderRoute: typeof CaseStudiesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/index copy': {
-      id: '/index copy'
-      path: '/index copy'
-      fullPath: '/index copy'
-      preLoaderRoute: typeof IndexcopyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/product-and-saas-ui-design': {
@@ -178,7 +158,6 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   CaseStudiesRoute: CaseStudiesRoute,
-  IndexcopyRoute: IndexcopyRoute,
   ProductAndSaasUiDesignRoute: ProductAndSaasUiDesignRoute,
   SkillsRoute: SkillsRoute,
   UxArchitectureRoute: UxArchitectureRoute,
