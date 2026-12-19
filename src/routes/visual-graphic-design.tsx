@@ -225,7 +225,7 @@ function VisualGraphicDesignPage() {
                 <div className={`relative grid place-items-center overflow-hidden bg-black/20 ${item.kind === "video" ? "aspect-video" : "aspect-[4/5] p-5"}`}>
                   {item.kind === "video" ? (
                     <>
-                      <video src={item.src} muted playsInline preload="metadata" poster={item.poster} className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
+                      <video src={item.src} muted playsInline preload="none" poster={item.poster} className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
                       <span className="absolute grid size-12 place-items-center rounded-full bg-surface/85 text-foreground transition-transform group-hover:scale-110">
                         <Play className="ml-1 size-5" fill="currentColor" />
                       </span>

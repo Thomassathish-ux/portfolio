@@ -84,7 +84,7 @@ function ToolPills({ tools }: { tools: string[] }) {
     <div className="group mt-[28px] flex flex-wrap gap-[10px]">
       {tools.map((tool) => (
         <span key={tool} className="inline-flex h-[36px] items-center gap-[8px] rounded-[6px] border border-foreground/10 bg-foreground/[0.055] px-3 font-heading text-[11px] font-medium text-foreground/80 transition-all duration-300 hover:-translate-y-[2px] hover:border-brand-soft/30 hover:bg-foreground/[0.09] hover:text-foreground">
-          {toolIcons[tool] && <img src={toolIcons[tool]} alt="" aria-hidden="true" className="size-[18px] object-contain transition-transform duration-300 group-hover:scale-105" />}
+          {toolIcons[tool] && <img src={toolIcons[tool]} alt="" aria-hidden="true" loading="lazy" className="size-[18px] object-contain transition-transform duration-300 group-hover:scale-105" />}
           {tool}
         </span>
       ))}
