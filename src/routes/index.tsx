@@ -478,15 +478,6 @@ function Testimonial() {
               ))}
             </div>
           </div>
-          <div className="mt-5 flex items-center justify-between border-t border-ink/15 pt-4">
-            <button type="button" aria-label="Previous certificate image" onClick={showPrevious} className="grid size-10 place-items-center rounded-full border border-ink/20 transition-colors hover:bg-ink/10">
-              <ArrowLeft className="size-4" />
-            </button>
-            <p className="font-heading text-sm" aria-live="polite">{activeCertificate + 1} / {certificates.length}</p>
-            <button type="button" aria-label="Next certificate image" onClick={showNext} className="grid size-10 place-items-center rounded-full border border-ink/20 transition-colors hover:bg-ink/10">
-              <ArrowRight className="size-4" />
-            </button>
-          </div>
         </div>
 
         <div className="flex min-h-[320px] flex-col justify-between gap-10 lg:py-8">
