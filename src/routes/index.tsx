@@ -11,6 +11,7 @@ import uxArchitectureImage from "../assets/Images/AI Design Tools.jpg";
 import productSaasImage from "../assets/Images/PRODUCT & SAAS UI DESIGN.png";
 import visualGraphicImage from "../assets/Images/Visual-Graphic Design.jpg";
 import realEstateImage from "../assets/Images/3d-images/real-estate.png";
+import fanImage from "../assets/Images/3d-images/Fan.png";
 import lakeVistaIcon1 from "../assets/Images/3d-images/img-icon1.png";
 import lakeVistaIcon2 from "../assets/Images/3d-images/img-icon2.png";
 import lakeVistaBackdrop from "../assets/Images/3d-images/img-backdrop1.svg";
@@ -67,6 +68,7 @@ function Index() {
         <Services />
         <MotionShowcase />
         <LakeVistaShowcase />
+        <CromptonFanShowcase />
         <Capabilities />
         <WhyUs />
         <Testimonial />
@@ -142,7 +144,7 @@ function Services() {
       <div>
         <p className="font-body text-[16px] uppercase tracking-tight text-[oklch(0.62_0.23_25)]"><span className="opacity-60">// </span>Who I Am</p>
         <h2><span className={`${h10} text-foreground`}>5</span><span className={`${h9} text-foreground px-2`}>Years</span>
-        <br/><span className={`${h8}`}>of Experience</span></h2>
+          <br /><span className={`${h8}`}>of Experience</span></h2>
         <a href={resumePdf} target="_blank" rel="noopener noreferrer" className="hero-editorial-cta mt-[48px]">
           View Resume <ArrowUpRight className="size-4" />
         </a>
@@ -363,9 +365,8 @@ function Capabilities() {
           {capabilities.map(({ icon: Icon, title, description }, index) => (
             <article
               key={title}
-              className={`min-h-[170px] p-5 sm:p-6 ${
-                index % 2 === 0 ? "bg-white/[0]" : "bg-white/[0.02]"
-              }`}
+              className={`min-h-[170px] p-5 sm:p-6 ${index % 2 === 0 ? "bg-white/[0]" : "bg-white/[0.02]"
+                }`}
             >
               <Icon aria-hidden="true" className="size-[26px] text-[oklch(0.62_0.23_25)]" strokeWidth={1.6} />
               <h3 className="mt-4 font-heading text-[16px] font-medium text-[oklch(0.97_0.01_20)]">{title}</h3>
@@ -390,7 +391,7 @@ function LakeVistaShowcase() {
       <div className={`${wrap} relative z-10`}>
         <div className="grid items-start gap-10 md:grid-cols-[250px_minmax(0,1fr)] md:gap-[44px]">
           <div className="pt-[8px]">
-            
+
             <p className="text-[10px] uppercase tracking-[0.14em] text-[#c55a72]">
               // Featured Website Project
             </p>
@@ -403,7 +404,7 @@ function LakeVistaShowcase() {
             </p>
 
             <div className="relative mt-8 pl-10">
-              
+
               <div className="absolute bottom-[0px] left-0 origin-bottom-left -rotate-90 text-[16px] leading-none text-center text-[oklch(0.78_0.01_20)] bg-[#ffffff] px-[0px] py-[13px] w-full">
                 Optimal Success
               </div>
@@ -441,21 +442,21 @@ function LakeVistaShowcase() {
             >
               <div className="relative w-full">
                 <img
-                src={lakeVistaIcon2}
-                alt=""
-                className="absolute -top-[5px] -right-[5px] w-[82px] object-contain"
-              />
-              <img
-                src={realEstateImage}
-                alt="Lake Vista residential experience"
-                loading="lazy"
-                className="aspect-[16/8.9] w-full object-cover"
-              />
-              <img
-                src={lakeVistaIcon1}
-                alt=""
-                className="absolute -left-[5px] -bottom-[5px] w-[82px] object-contain z-1"
-              />
+                  src={lakeVistaIcon2}
+                  alt=""
+                  className="absolute -top-[5px] -right-[5px] w-[82px] object-contain"
+                />
+                <img
+                  src={realEstateImage}
+                  alt="Lake Vista residential experience"
+                  loading="lazy"
+                  className="aspect-[16/8.9] w-full object-cover"
+                />
+                <img
+                  src={lakeVistaIcon1}
+                  alt=""
+                  className="absolute -left-[5px] -bottom-[5px] w-[82px] object-contain z-1"
+                />
               </div>
             </a>
 
@@ -468,6 +469,105 @@ function LakeVistaShowcase() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex w-fit items-center gap-2 border-b border-[oklch(0.62_0.23_25)] pb-1 font-heading text-[11px] font-medium text-[oklch(0.97_0.01_20)] transition-colors hover:text-[oklch(0.62_0.23_25)]"
+              >
+                View Live Website <ArrowUpRight className="size-4" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function CromptonFanShowcase() {
+  const projectUrl = "https://thomassathish-ux.github.io/Fan/";
+
+  return (
+    <section className="relative overflow-hidden bg-[oklch(0.13_0.006_25)] py-[70px] text-[oklch(0.97_0.01_20)] md:py-[92px]">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <img
+          src={lakeVistaBackdrop}
+          alt=""
+          className="absolute bottom-0 right-0 h-[78%] w-[522px] max-w-[42%] rotate-180 object-contain object-bottom-left"
+        />
+      </div>
+      <div className={`${wrap} relative z-10`}>
+        <div className="grid items-start gap-10 md:grid-cols-[minmax(0,1fr)_250px] md:gap-[44px]">
+          <div className="order-2 pt-[8px]">
+            <p className="text-[10px] uppercase tracking-[0.14em] text-[#c7a86a]">
+              // Featured Website Project
+            </p>
+            <div className="mt-5 h-px w-[44px] bg-[#c7a86a]" />
+            <h3 className="mt-5 font-heading text-[34px] leading-[1.08] font-medium tracking-[-0.04em] text-[oklch(0.97_0.01_20)]">
+              Crompton <span className="text-[#c7a86a]">SilentPro</span>
+            </h3>
+            <p className="mt-5 max-w-[31ch] pb-[30px] text-[13px] leading-[1.65] text-[oklch(0.76_0.01_20)]">
+              A cinematic product experience presenting quiet airflow, smart comfort, and thoughtful design for everyday living.
+            </p>
+
+            <div className="mt-8 grid grid-cols-[34px_minmax(0,1fr)] items-stretch gap-x-5">
+                <div className="rotate-180 text-[11px] text-center leading-none text-[oklch(0.78_0.01_20)] [writing-mode:vertical-rl] bg-[#ffffff] px-[0px] py-[13px] w-full">
+                  Designed for Comfort
+                </div>
+              <div className="grid grid-rows-3">
+                <div className="flex min-h-[78px] flex-col justify-center">
+                  <strong className="block font-heading text-[31px] leading-none font-medium">60%</strong>
+                  <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">Up to energy savings</p>
+                </div>
+                <div className="flex min-h-[78px] flex-col justify-center">
+                  <strong className="block font-heading text-[31px] leading-none font-medium">04</strong>
+                  <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">Interactive story chapters</p>
+                </div>
+                <div className="flex min-h-[78px] flex-col justify-center">
+                  <strong className="block font-heading text-[25px] leading-none font-medium">BLDC</strong>
+                  <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">Efficient, quiet performance</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="order-1 min-w-0">
+            <h2 className="mb-6 max-w-[660px] font-heading text-[20px] leading-[1.35] font-medium tracking-[-0.02em] md:text-[24px]">
+              Air that moves. Silence that stays.
+            </h2>
+            <a
+              href={projectUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open the Crompton SilentPro fan experience"
+              className="relative overflow-hidden rounded-[7px] bg-black/20 shadow-[0_14px_36px_rgba(0,0,0,0.35)]"
+            >
+              <div className="relative w-full">
+                <img
+                  src={lakeVistaIcon2}
+                  alt=""
+                  className="absolute -top-[5px] -right-[5px] w-[82px] object-contain"
+                />
+                <img
+                  src={fanImage}
+                  alt="Crompton SilentPro fan website experience"
+                  loading="lazy"
+                  className="h-full w-full object-cover object-top"
+                />
+                <img
+                  src={lakeVistaIcon1}
+                  alt=""
+                  className="absolute -left-[5px] -bottom-[5px] w-[82px] object-contain z-1"
+                />
+              </div>
+
+            </a>
+
+            <div className="mt-5 grid gap-4 border-t border-white/12 pt-5 md:grid-cols-[minmax(0,1fr)_150px] md:items-center">
+              <p className="max-w-[76ch] text-[12px] leading-[1.65] text-[oklch(0.76_0.01_20)] md:text-[13px]">
+                A scroll-led brand story moves from a calm home setting to product benefits and design details, connecting energy-efficient BLDC technology with a quieter, more comfortable everyday experience.
+              </p>
+              <a
+                href={projectUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-fit items-center gap-2 border-b border-[#c7a86a] pb-1 font-heading text-[11px] font-medium text-[oklch(0.97_0.01_20)] transition-colors hover:text-[#c7a86a]"
               >
                 View Live Website <ArrowUpRight className="size-4" />
               </a>
