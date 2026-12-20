@@ -10,6 +10,10 @@ import resumePdf from "../assets/Images/Thomas_Sathish_Designer.pdf?url";
 import uxArchitectureImage from "../assets/Images/AI Design Tools.jpg";
 import productSaasImage from "../assets/Images/PRODUCT & SAAS UI DESIGN.png";
 import visualGraphicImage from "../assets/Images/Visual-Graphic Design.jpg";
+import realEstateImage from "../assets/Images/3d-images/real-estate.png";
+import lakeVistaIcon1 from "../assets/Images/3d-images/img-icon1.png";
+import lakeVistaIcon2 from "../assets/Images/3d-images/img-icon2.png";
+import lakeVistaBackdrop from "../assets/Images/3d-images/img-backdrop1.svg";
 import {
   ArrowLeft,
   ArrowRight,
@@ -62,6 +66,7 @@ function Index() {
         <MarqueeTrack />
         <Services />
         <MotionShowcase />
+        <LakeVistaShowcase />
         <Capabilities />
         <WhyUs />
         <Testimonial />
@@ -367,6 +372,107 @@ function Capabilities() {
               <p className="mt-2 max-w-[38ch] text-[13px] leading-[1.55] text-[oklch(0.76_0.01_20)]">{description}</p>
             </article>
           ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function LakeVistaShowcase() {
+  return (
+    <section className="relative overflow-hidden bg-[oklch(0.13_0.006_25)] py-[70px] text-[oklch(0.97_0.01_20)] md:py-[92px]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+      >
+        <img src={lakeVistaBackdrop} alt="" className="absolute bottom-0 left-0 h-[78%] w-[522px] max-w-[42%] object-contain object-bottom-left" />
+      </div>
+      <div className={`${wrap} relative z-10`}>
+        <div className="grid items-start gap-10 md:grid-cols-[250px_minmax(0,1fr)] md:gap-[44px]">
+          <div className="pt-[8px]">
+            
+            <p className="text-[10px] uppercase tracking-[0.14em] text-[#c55a72]">
+              // Featured Website Project
+            </p>
+            <div className="mt-5 h-px w-[44px] bg-[#c55a72]" />
+            <h3 className="mt-5 font-heading text-[44px] leading-none font-medium tracking-[-0.05em] text-[oklch(0.97_0.01_20)]">
+              Lake<span className="text-[oklch(0.62_0.23_25)]">Vista</span>
+            </h3>
+            <p className="mt-5 pb-[30px] max-w-[31ch] text-[13px] leading-[1.65] text-[oklch(0.76_0.01_20)]">
+              A premium real-estate website that turns a residence into a clear, aspirational, and memorable digital experience.
+            </p>
+
+            <div className="relative mt-8 pl-10">
+              
+              <div className="absolute bottom-[0px] left-0 origin-bottom-left -rotate-90 text-[16px] leading-none text-center text-[oklch(0.78_0.01_20)] bg-[#ffffff] px-[0px] py-[13px] w-full">
+                Optimal Success
+              </div>
+              <div className="mt-10">
+                <strong className="block font-heading text-[31px] leading-none font-medium">90%</strong>
+                <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">
+                  Positioning
+                </p>
+              </div>
+              <div className="mt-10">
+                <strong className="block font-heading text-[31px] leading-none font-medium">80%</strong>
+                <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">
+                  Engagement in visual exploration
+                </p>
+              </div>
+              <div className="mt-10">
+                <strong className="block font-heading text-[31px] leading-none font-medium">100%</strong>
+                <p className="mt-1 text-[9px] leading-[1.35] text-[oklch(0.78_0.01_20)]">
+                  Tailored solutions with cinematic storytelling
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="min-w-0">
+            <h2 className="mb-6 max-w-[660px] font-heading text-[20px] leading-[1.35] font-medium tracking-[-0.02em] md:text-[24px]">
+              A residence above the ordinary — designed around water, gardens, sky, and the feeling of coming home.
+            </h2>
+            <a
+              href="https://thomassathish-ux.github.io/Real-Estate/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open the Lake Vista real-estate project"
+              className="relative overflow-hidden rounded-[7px] bg-black/20 shadow-[0_14px_36px_rgba(0,0,0,0.35)]"
+            >
+              <div className="relative w-full">
+                <img
+                src={lakeVistaIcon2}
+                alt=""
+                className="absolute -top-[5px] -right-[5px] w-[82px] object-contain"
+              />
+              <img
+                src={realEstateImage}
+                alt="Lake Vista residential experience"
+                loading="lazy"
+                className="aspect-[16/8.9] w-full object-cover"
+              />
+              <img
+                src={lakeVistaIcon1}
+                alt=""
+                className="absolute -left-[5px] -bottom-[5px] w-[82px] object-contain z-1"
+              />
+              </div>
+            </a>
+
+            <div className="mt-5 grid gap-4 border-t border-white/12 pt-5 md:grid-cols-[minmax(0,1fr)_150px] md:items-center">
+              <p className="max-w-[76ch] text-[12px] leading-[1.65] text-[oklch(0.76_0.01_20)] md:text-[13px]">
+                LakeVista presents the property through a calm, editorial visual language. The experience highlights waterfront views, curated amenities, and private residence details while guiding visitors toward a personal appointment.
+              </p>
+              <a
+                href="https://thomassathish-ux.github.io/Real-Estate/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-fit items-center gap-2 border-b border-[oklch(0.62_0.23_25)] pb-1 font-heading text-[11px] font-medium text-[oklch(0.97_0.01_20)] transition-colors hover:text-[oklch(0.62_0.23_25)]"
+              >
+                View Live Website <ArrowUpRight className="size-4" />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
