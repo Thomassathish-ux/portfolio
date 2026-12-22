@@ -135,7 +135,7 @@ function Hero() {
 
 const services = [
   { title: ["Product Designer & UI/UX Designer"], body: "Build your brand on a strong, thoughtful foundation. Develop a clear strategy that shapes your visuals and guides smart, long term business decisions." },
-  { title: ["Visual Graphic Designer"], body: "Build your brand on a strong, thoughtful foundation. Develop a clear strategy that shapes your visuals and guides smart, long term business decisions." },
+  { title: ["Visual Graphic Designer"], body: "Create a powerful visual identity that brings your brand to life. Craft meaningful designs, build a consistent visual language, and communicate your brand's story through impactful creativity." },
 ];
 
 function Services() {
