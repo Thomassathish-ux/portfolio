@@ -41,6 +41,10 @@ import keralaAyurvedaVideo from "@/assets/Images/Visual_Graphi_Design/Video/kera
 import passengerVideo from "@/assets/Images/Visual_Graphi_Design/Video/passenger.mp4";
 import proglintVideo from "@/assets/Images/Visual_Graphi_Design/Video/proglint.mp4";
 import proglintPoster from "@/assets/Images/Visual_Graphi_Design/Video/proglint-thumbnail.png";
+import industrialSafetyPpt from "@/assets/Images/Visual_Graphi_Design/PPT/AI-Powered Industrial Safety & Smart Manufacturing.pdf?url";
+import dexionPpt from "@/assets/Images/Visual_Graphi_Design/PPT/Dexion-ppt.pdf?url";
+import proglintStorePpt from "@/assets/Images/Visual_Graphi_Design/PPT/Proglint  Smart Store Application.pdf?url";
+import protonectPpt from "@/assets/Images/Visual_Graphi_Design/PPT/protonect.pptx.pdf?url";
 
 export const Route = createFileRoute("/visual-graphic-design")({
   head: () => ({
@@ -52,12 +56,13 @@ export const Route = createFileRoute("/visual-graphic-design")({
   component: VisualGraphicDesignPage,
 });
 
-const galleryTabs = ["All", "Creatives", "Brandings", "Videos"] as const;
+const galleryTabs = ["All", "Creatives", "Brandings", "Videos", "PPT"] as const;
 type GalleryTab = (typeof galleryTabs)[number];
 type GalleryItem =
   | { title: string; category: "Creatives"; kind: "image"; image: string }
   | { title: string; category: "Brandings"; kind: "branding"; image: string; pdf?: string }
-  | { title: string; category: "Videos"; kind: "video"; src: string; poster?: string };
+  | { title: string; category: "Videos"; kind: "video"; src: string; poster?: string }
+  | { title: string; category: "PPT"; kind: "pdf"; src: string };
 
 const creatives: GalleryItem[] = [
   { title: "Bolero MAXX HD", category: "Creatives", kind: "image", image: boleroMaxx },
@@ -98,8 +103,15 @@ const videos: GalleryItem[] = [
   { title: "Proglint", category: "Videos", kind: "video", src: proglintVideo, poster: proglintPoster },
 ];
 
+const presentations: GalleryItem[] = [
+  { title: "AI-Powered Industrial Safety & Smart Manufacturing", category: "PPT", kind: "pdf", src: industrialSafetyPpt },
+  { title: "Dexion", category: "PPT", kind: "pdf", src: dexionPpt },
+  { title: "Proglint Smart Store Application", category: "PPT", kind: "pdf", src: proglintStorePpt },
+  { title: "Protonect", category: "PPT", kind: "pdf", src: protonectPpt },
+];
+
 const wrap = "mx-auto w-full max-w-[1350px] px-2";
-const galleryItems: GalleryItem[] = [...creatives, ...brands, ...videos];
+const galleryItems: GalleryItem[] = [...creatives, ...brands, ...videos, ...presentations];
 
 function SectionTitle({ eyebrow, title }: { eyebrow: string; title: string }) {
   return (
@@ -222,7 +234,7 @@ function VisualGraphicDesignPage() {
                 aria-label={`Open ${item.title} in viewer`}
                 className="group cursor-pointer overflow-hidden rounded-[12px] border border-foreground/10 bg-foreground/[0.03] text-left transition-[border-color,box-shadow] duration-300 ease-out hover:border-brand-soft/50 hover:shadow-[var(--shadow-glow)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-soft"
               >
-                <div className={`relative grid place-items-center overflow-hidden bg-black/20 ${item.kind === "video" ? "aspect-video" : "aspect-[4/5] p-5"}`}>
+                <div className={`relative grid place-items-center overflow-hidden bg-black/20 ${item.kind === "video" || item.kind === "pdf" ? "aspect-video" : "aspect-[4/5] p-5"}`}>
                   {item.kind === "video" ? (
                     <>
                       <video src={item.src} muted playsInline preload="none" poster={item.poster} className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
@@ -230,6 +242,15 @@ function VisualGraphicDesignPage() {
                         <Play className="ml-1 size-5" fill="currentColor" />
                       </span>
                     </>
+                  ) : item.kind === "pdf" ? (
+                    <iframe
+                      src={`${item.src}#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH`}
+                      title={`${item.title} first slide preview`}
+                      aria-hidden="true"
+                      tabIndex={-1}
+                      loading="lazy"
+                      className="pointer-events-none h-full w-full border-0 bg-white"
+                    />
                   ) : (
                     <img src={item.image} alt="" loading="lazy" className="h-full w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.04]" />
                   )}
@@ -290,6 +311,12 @@ function VisualGraphicDesignPage() {
                   <source src={activeItem.src} type="video/mp4" />
                   Your browser does not support the video element.
                 </video>
+              ) : activeItem.kind === "pdf" ? (
+                <iframe
+                  src={`${activeItem.src}#toolbar=0&navpanes=0&scrollbar=0`}
+                  title={`${activeItem.title} presentation PDF`}
+                  className="h-[72vh] w-full rounded-md bg-white"
+                />
               ) : activeItem.kind === "branding" && activeItem.pdf ? (
                 <iframe
                   src={`${activeItem.pdf}#toolbar=0&navpanes=0&scrollbar=0`}
