@@ -32,13 +32,19 @@ import blocklith from "@/assets/Images/Visual_Graphi_Design/Logo-Branding/Blockl
 import dexianVideo from "@/assets/Images/Visual_Graphi_Design/Video/Dexian.mp4";
 import dexianPoster from "@/assets/Images/Visual_Graphi_Design/Video/Dexian-thumbnail.png";
 import thanjavurVideo from "@/assets/Images/Visual_Graphi_Design/Video/Thanjavur.mp4";
+import thanjavurPoster from "@/assets/Images/Visual_Graphi_Design/Video/Thanjavur-thumbnail.jpg";
 import tharVideo from "@/assets/Images/Visual_Graphi_Design/Video/Thar_OG_v2.mp4";
+import tharPoster from "@/assets/Images/Visual_Graphi_Design/Video/Thar-thumbnail.jpg";
 import udoVideo from "@/assets/Images/Visual_Graphi_Design/Video/UDO.mp4";
+import udoPoster from "@/assets/Images/Visual_Graphi_Design/Video/UDO-thumbnail.jpg";
 import collegeVideo from "@/assets/Images/Visual_Graphi_Design/Video/college.mp4";
+import collegePoster from "@/assets/Images/Visual_Graphi_Design/Video/college-thumbnail.jpg";
 import invitationVideo from "@/assets/Images/Visual_Graphi_Design/Video/invitation.mp4";
 import invitationPoster from "@/assets/Images/Visual_Graphi_Design/Video/invitation-thumbnail.png";
 import keralaAyurvedaVideo from "@/assets/Images/Visual_Graphi_Design/Video/kerala_AYURVEDA.mp4";
+import keralaAyurvedaPoster from "@/assets/Images/Visual_Graphi_Design/Video/kerala-AYURVEDA-thumbnail.jpg";
 import passengerVideo from "@/assets/Images/Visual_Graphi_Design/Video/passenger.mp4";
+import passengerPoster from "@/assets/Images/Visual_Graphi_Design/Video/passenger-thumbnail.jpg";
 import proglintVideo from "@/assets/Images/Visual_Graphi_Design/Video/proglint.mp4";
 import proglintPoster from "@/assets/Images/Visual_Graphi_Design/Video/proglint-thumbnail.png";
 import industrialSafetyPpt from "@/assets/Images/Visual_Graphi_Design/PPT/AI-Powered Industrial Safety & Smart Manufacturing.pdf?url";
@@ -93,13 +99,13 @@ const brands: GalleryItem[] = [
 
 const videos: GalleryItem[] = [
   { title: "Dexian", category: "Videos", kind: "video", src: dexianVideo, poster: dexianPoster },
-  { title: "Thanjavur", category: "Videos", kind: "video", src: thanjavurVideo },
-  { title: "Thar", category: "Videos", kind: "video", src: tharVideo },
-  { title: "UDO", category: "Videos", kind: "video", src: udoVideo },
-  { title: "College", category: "Videos", kind: "video", src: collegeVideo },
+  { title: "Thanjavur", category: "Videos", kind: "video", src: thanjavurVideo, poster: thanjavurPoster },
+  { title: "Thar", category: "Videos", kind: "video", src: tharVideo, poster: tharPoster },
+  { title: "UDO", category: "Videos", kind: "video", src: udoVideo, poster: udoPoster },
+  { title: "College", category: "Videos", kind: "video", src: collegeVideo, poster: collegePoster },
   { title: "Invitation", category: "Videos", kind: "video", src: invitationVideo, poster: invitationPoster },
-  { title: "Kerala Ayurveda", category: "Videos", kind: "video", src: keralaAyurvedaVideo },
-  { title: "Passenger", category: "Videos", kind: "video", src: passengerVideo },
+  { title: "Kerala Ayurveda", category: "Videos", kind: "video", src: keralaAyurvedaVideo, poster: keralaAyurvedaPoster },
+  { title: "Passenger", category: "Videos", kind: "video", src: passengerVideo, poster: passengerPoster },
   { title: "Proglint", category: "Videos", kind: "video", src: proglintVideo, poster: proglintPoster },
 ];
 
