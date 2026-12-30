@@ -1,5 +1,4 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { CloudCog, CodeXml, Palette, Workflow } from "lucide-react";
 import { useEffect } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { NewsletterFooter } from "@/components/NewsletterFooter";
