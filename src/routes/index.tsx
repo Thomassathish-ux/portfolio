@@ -1,6 +1,5 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
-import phoneScene from "@/assets/phone_reach.webp.asset.json";
 import MYImage from "../assets/Images/my-5.png"
 import workWithMe from "../assets/Images/work-with-me.png";
 import vrWoman from "@/assets/vr_woman.webp.asset.json";
